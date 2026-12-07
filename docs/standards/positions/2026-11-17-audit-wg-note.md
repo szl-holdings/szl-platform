@@ -43,3 +43,21 @@
 ## Status update (2026-11-17)
 
 The BoF request is posted: [bofreq-kuhlewind-audit-agent-use-of-delegation-and-interaction-traceability](https://datatracker.ietf.org/doc/bofreq-kuhlewind-audit-agent-use-of-delegation-and-interaction-traceability/) — WG forming, proposed chair Yaroslav Rosomakho, proponents M. Kühlewind (Ericsson), H. Birkholz (Fraunhofer SIT), P. Dingle (Microsoft); side meeting at IETF 126; draft charter text public; discussion on [audit@ietf.org](https://mailarchive.ietf.org/arch/browse/audit/). The input above maps directly onto the charter's audit-record data-model scope; SZL will engage on the list and at IETF 126.
+
+## Status update (2026-12-07)
+
+The BoF was held at IETF 127; audit@ietf.org reopened 2026-12-03 focused on
+second-BoF issues (a second BoF is subject to IESG approval). **SZL filed
+its list position on 2026-12-07**, raising R1 — a signed set-level
+completeness statement over gilda-04 §4.9 sets, in the shape AAT-11 §8.5
+established with §14.7 false-completeness semantics — with R2
+(memory-governance member class) and R3 (offline-verification conformance
+pin) referenced as tracked asks. Full position detail:
+[2026-11-23-gilda-04.md](2026-11-23-gilda-04.md). The memory-governance
+landscape update filed the same day
+([2026-12-07-memory-governance-update.md](2026-12-07-memory-governance-update.md))
+strengthens the R2 evidence: durga-01 (compaction-boundary erasure
+receipts), das-00 (erasure-follows-derivation semantics), 1f916-01
+(witness-countersigned logs) all approach the gap from different edges;
+none claims the center. The gilda-04 author comment (R1–R3) remains
+send-gated on owner go.
