@@ -33,6 +33,8 @@ verified against the full draft text before filing.
 | 2026-11-23 | [draft-sharif-agent-audit-trail-11](2026-11-23-aat-11.md) | Support reaffirmed — -10/-11 diffs verified; four requested extensions all still open |
 | 2026-11-23 | [draft-gilda-audit-agent-audit-record-04](2026-11-23-gilda-04.md) | Support — envelopes + offline verification adopted normatively (positions 1 & 3); set-level completeness statement and memory-governance event class requested |
 | 2026-11-23 | [Weekly watch record](2026-11-23-watch-record.md) | AUDIT BoF held at IETF 127; list closed until Dec 3; gilda-04 adopts DSSE envelopes normatively |
+| 2026-12-07 | [Memory-governance gap update](2026-12-07-memory-governance-update.md) | Landscape update — durga-01 support w/ extensions; das-00 observe; core gap remains unclaimed |
+| 2026-12-07 | [Weekly watch record](2026-12-07-watch-record.md) | Tracked drafts unchanged; audit@ reopened; SZL list position filed (R1 raise) |
 
 ## Realizing artifacts
 
