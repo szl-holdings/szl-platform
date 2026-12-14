@@ -19,7 +19,17 @@ This monorepo is the Python engineering layer of the SZL Holdings estate. It exi
 anyone — an investor, an auditor, a new engineer, or an adversary — can clone one tree,
 run one command, and independently verify everything the estate asserts about itself.
 
+## Scope and data boundary
+
+The excerpt states no clinical scope or data-acceptance boundary. Whether the repository is non-clinical, accepts patient data, or handles PHI is UNKNOWN.
+
 ## Install and verify
+
+## What this is NOT
+
+- It is not an assertion-only system. Every artifact is accompanied by a verifiable receipt or named `*.unsigned.json`, and an empty `signatures` array is never called signed.
+- It does not treat `UNKNOWN` as `PASS`. Outcomes are `PASS | WARN | FAIL | BLOCKED | UNKNOWN`, and promotion logic treats `UNKNOWN` as non-passing everywhere.
+- It does not embed timestamps in deterministic bodies. Time lives only in runtime receipts, and `make idempotent` builds twice and diffs the results.
 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate   # make uses `python3 -m pip`
